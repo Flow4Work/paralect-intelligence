@@ -1,0 +1,340 @@
+{
+  "checkedAt": "2026-12-21",
+  "ratings": [
+    {
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "reviewCount": 20,
+      "url": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "distribution": {
+        "4": 1,
+        "5": 19
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "id": "clutch-paralect-1",
+      "topic": "Design",
+      "url": "https://clutch.co/profile/paralect-0#review-1",
+      "rating": 5,
+      "titleI18n": [
+        "Graphic Design for Payment Infrastructure Company",
+        "Graphic Design for Payment Infrastructure Company"
+      ],
+      "summary": [
+        "Thanks to Paralect Inc.'s work, the client experienced faster sales cycles, increased conversion rates, and stronger message retention from prospects. The team managed the project well, communicating effectively and delivering on time. They understood the needs and translated them well.",
+        "Thanks to Paralect Inc.'s work, the client experienced faster sales cycles, increased conversion rates, and stronger message retention from prospects. The team managed the project well, communicating effectively and delivering on time. They understood the needs and translated them well."
+      ],
+      "title": "Graphic Design for Payment Infrastructure Company",
+      "date": "2026-04-20"
+    },
+    {
+      "id": "clutch-paralect-2",
+      "topic": "Outcome",
+      "url": "https://clutch.co/profile/paralect-0#review-2",
+      "rating": 5,
+      "titleI18n": [
+        "Web App Development for Demand Generation Company",
+        "Web App Development for Demand Generation Company"
+      ],
+      "summary": [
+        "Paralect Inc. has delivered a highly polished, easy-to-use web app that has become critical to the client and helped them achieve over 15% year-over-year revenue growth. Their organized and flexible project management stands out, as does their commitment to delivering high-quality products.",
+        "Paralect Inc. has delivered a highly polished, easy-to-use web app that has become critical to the client and helped them achieve over 15% year-over-year revenue growth. Their organized and flexible project management stands out, as does their commitment to delivering high-quality products."
+      ],
+      "title": "Web App Development for Demand Generation Company",
+      "date": "2025-09-05"
+    },
+    {
+      "id": "clutch-paralect-3",
+      "topic": "Design",
+      "url": "https://clutch.co/profile/paralect-0#review-3",
+      "rating": 5,
+      "titleI18n": [
+        "UX/UI & Graphic Design for Sleep Health Co",
+        "UX/UI & Graphic Design for Sleep Health Co"
+      ],
+      "summary": [
+        "Paralect Inc. delivered high-quality work within the agreed timeline, meeting the client's expectations. The team communicated frequently via Slack, email, and video calls. Moreover, the team was responsive to feedback and changes. The client was impressed with the team's work quality.",
+        "Paralect Inc. delivered high-quality work within the agreed timeline, meeting the client's expectations. The team communicated frequently via Slack, email, and video calls. Moreover, the team was responsive to feedback and changes. The client was impressed with the team's work quality."
+      ],
+      "title": "UX/UI & Graphic Design for Sleep Health Co",
+      "date": "2025-04-01"
+    },
+    {
+      "id": "clutch-paralect-4",
+      "topic": "Delivery speed",
+      "url": "https://clutch.co/profile/paralect-0#review-4",
+      "rating": 5,
+      "titleI18n": [
+        "Mobile App Dev for Sports Media Company",
+        "Mobile App Dev for Sports Media Company"
+      ],
+      "summary": [
+        "The app that Paralect Inc. has developed has been launched in the App Store and has received positive feedback from users. Paralect Inc. delivers high-quality work in a timely and transparent manner. The team is always ready to communicate ideas via Slack and implement them effectively.",
+        "The app that Paralect Inc. has developed has been launched in the App Store and has received positive feedback from users. Paralect Inc. delivers high-quality work in a timely and transparent manner. The team is always ready to communicate ideas via Slack and implement them effectively."
+      ],
+      "title": "Mobile App Dev for Sports Media Company",
+      "date": "2023-07-31"
+    },
+    {
+      "id": "clutch-paralect-5",
+      "topic": "Delivery speed",
+      "url": "https://clutch.co/profile/paralect-0#review-5",
+      "rating": 5,
+      "titleI18n": [
+        "Web Dev for Online Training Platform",
+        "Web Dev for Online Training Platform"
+      ],
+      "summary": [
+        "Paralect Inc. effectively established the client's platform, enabling them to launch it for students. The service provider delivered all releases on time and often included additional items. Their expertise, client-oriented attitude, and collaborative and friendly approach were commendable.",
+        "Paralect Inc. effectively established the client's platform, enabling them to launch it for students. The service provider delivered all releases on time and often included additional items. Their expertise, client-oriented attitude, and collaborative and friendly approach were commendable."
+      ],
+      "title": "Web Dev for Online Training Platform",
+      "date": "2023-06-13"
+    },
+    {
+      "id": "clutch-paralect-6",
+      "topic": "Delivery speed",
+      "url": "https://clutch.co/profile/paralect-0#review-6",
+      "rating": 5,
+      "titleI18n": [
+        "Mobile App & Custom Software Dev for Alumni Engagement Co",
+        "Mobile App & Custom Software Dev for Alumni Engagement Co"
+      ],
+      "summary": [
+        "Thanks to Paralect Inc., the client has experienced a significant boost in downloads, B2B sales, and engagement levels. The service provider is timely in both delivery and addressing potential issues. Their competencies, trustworthiness, and client-oriented approach are key elements of their work.",
+        "Thanks to Paralect Inc., the client has experienced a significant boost in downloads, B2B sales, and engagement levels. The service provider is timely in both delivery and addressing potential issues. Their competencies, trustworthiness, and client-oriented approach are key elements of their work."
+      ],
+      "title": "Mobile App & Custom Software Dev for Alumni Engagement Co",
+      "date": "2023-06-08"
+    },
+    {
+      "id": "clutch-paralect-7",
+      "topic": "Communication",
+      "url": "https://clutch.co/profile/paralect-0#review-7",
+      "rating": 5,
+      "titleI18n": [
+        "E-Commerce Dev for Coral Reef Retailer",
+        "E-Commerce Dev for Coral Reef Retailer"
+      ],
+      "summary": [
+        "Paralect Inc. demonstrated excellent capability and willingness to make the client's project successful within a tight deadline. They ensured excellent communication through daily updates and weekly demos. Their collaborative and client-oriented approach was a key element of their work.",
+        "Paralect Inc. demonstrated excellent capability and willingness to make the client's project successful within a tight deadline. They ensured excellent communication through daily updates and weekly demos. Their collaborative and client-oriented approach was a key element of their work."
+      ],
+      "title": "E-Commerce Dev for Coral Reef Retailer",
+      "date": "2023-06-07"
+    },
+    {
+      "id": "clutch-paralect-8",
+      "topic": "Communication",
+      "url": "https://clutch.co/profile/paralect-0#review-8",
+      "rating": 5,
+      "titleI18n": [
+        "Custom Software Dev for Packaging Solutions Company",
+        "Custom Software Dev for Packaging Solutions Company"
+      ],
+      "summary": [
+        "Paralect Inc. successfully delivered the platform according to the planned features and functionalities. Their professionalism, structured approach, and effective communication throughout the project have been commendable. The team has consistently exceeded expectations in all aspects of their work.",
+        "Paralect Inc. successfully delivered the platform according to the planned features and functionalities. Their professionalism, structured approach, and effective communication throughout the project have been commendable. The team has consistently exceeded expectations in all aspects of their work."
+      ],
+      "title": "Custom Software Dev for Packaging Solutions Company",
+      "date": "2023-05-30"
+    },
+    {
+      "id": "clutch-paralect-9",
+      "topic": "Design",
+      "url": "https://clutch.co/profile/paralect-0#review-9",
+      "rating": 5,
+      "titleI18n": [
+        "Web Development for SaaS Company",
+        "Web Development for SaaS Company"
+      ],
+      "summary": [
+        "Thanks to Paralect Inc. to's support, the client has acquired paying customers within three weeks of launch and established a health roadmap. The team ensures a smooth workflow by delivering on time, communicating well, providing a clear, strategic perspective, and dealing with issues proactively.",
+        "Thanks to Paralect Inc. to's support, the client has acquired paying customers within three weeks of launch and established a health roadmap. The team ensures a smooth workflow by delivering on time, communicating well, providing a clear, strategic perspective, and dealing with issues proactively."
+      ],
+      "title": "Web Development for SaaS Company",
+      "date": "2023-05-23"
+    },
+    {
+      "id": "clutch-paralect-10",
+      "topic": "Design",
+      "url": "https://clutch.co/profile/paralect-0#review-10",
+      "rating": 5,
+      "titleI18n": [
+        "Mobile App Development for Technology Firm",
+        "Mobile App Development for Technology Firm"
+      ],
+      "summary": [
+        "Paralect Inc. successfully delivered a fully-functional mobile app and elevated the client's landing page and pitch deck, boosting their conversion rates. The team delivered on time and was always available to respond and assist. Their dedication to delivering a top-tier product stood out.",
+        "Paralect Inc. successfully delivered a fully-functional mobile app and elevated the client's landing page and pitch deck, boosting their conversion rates. The team delivered on time and was always available to respond and assist. Their dedication to delivering a top-tier product stood out."
+      ],
+      "title": "Mobile App Development for Technology Firm",
+      "date": "2023-05-23"
+    },
+    {
+      "id": "clutch-paralect-11",
+      "topic": "Design",
+      "url": "https://clutch.co/profile/paralect-0#review-11",
+      "rating": 5,
+      "titleI18n": [
+        "UI/UX Design & Web Dev for B2B SaaS Company",
+        "UI/UX Design & Web Dev for B2B SaaS Company"
+      ],
+      "summary": [
+        "In four weeks, Paralect Inc. successfully delivered the design and a complete website. The client was impressed with the team’s speed of development and their UI/UX design skills. They also worked well within the budget and timelines; they used Slack, Figma, and Google Docs to manage the project.",
+        "In four weeks, Paralect Inc. successfully delivered the design and a complete website. The client was impressed with the team’s speed of development and their UI/UX design skills. They also worked well within the budget and timelines; they used Slack, Figma, and Google Docs to manage the project."
+      ],
+      "title": "UI/UX Design & Web Dev for B2B SaaS Company",
+      "date": "2022-12-23"
+    },
+    {
+      "id": "clutch-paralect-12",
+      "topic": "Communication",
+      "url": "https://clutch.co/profile/paralect-0#review-12",
+      "rating": 5,
+      "titleI18n": [
+        "Mobile App Prototyping & Dev for Financial Services Co",
+        "Mobile App Prototyping & Dev for Financial Services Co"
+      ],
+      "summary": [
+        "Paralect Inc. delivered quality work and met the client's expectations. They communicated effectively via virtual meetings, emails, and messaging apps. The client was impressed with their dedication.",
+        "Paralect Inc. delivered quality work and met the client's expectations. They communicated effectively via virtual meetings, emails, and messaging apps. The client was impressed with their dedication."
+      ],
+      "title": "Mobile App Prototyping & Dev for Financial Services Co",
+      "date": "2026-09-04"
+    },
+    {
+      "id": "clutch-paralect-13",
+      "topic": "Design",
+      "url": "https://clutch.co/profile/paralect-0#review-13",
+      "rating": 5,
+      "titleI18n": [
+        "Web & Mobile App Design for Game Show Platform",
+        "Web & Mobile App Design for Game Show Platform"
+      ],
+      "summary": [
+        "Paralect Inc. has successfully delivered an intuitive, simple, and clean design for the app and website. As a result, the client is pleased with the engagement and has praised the team's project management skills. What stands out about Paralect Inc. is their ability to implement changes with speed.",
+        "Paralect Inc. has successfully delivered an intuitive, simple, and clean design for the app and website. As a result, the client is pleased with the engagement and has praised the team's project management skills. What stands out about Paralect Inc. is their ability to implement changes with speed."
+      ],
+      "title": "Web & Mobile App Design for Game Show Platform",
+      "date": "2025-12-20"
+    },
+    {
+      "id": "clutch-paralect-14",
+      "topic": "Design",
+      "url": "https://clutch.co/profile/paralect-0#review-14",
+      "rating": 4.5,
+      "titleI18n": [
+        "Mobile App Design & Development for Wellness Platform",
+        "Mobile App Design & Development for Wellness Platform"
+      ],
+      "summary": [
+        "Paralect Inc. successfully launched the app with numerous features, meeting the client's expectations. The team was directly aligned with the client's company values. Paralect Inc. understood the problem the client was trying to solve and provided extremely quick responses and excellent support.",
+        "Paralect Inc. successfully launched the app with numerous features, meeting the client's expectations. The team was directly aligned with the client's company values. Paralect Inc. understood the problem the client was trying to solve and provided extremely quick responses and excellent support."
+      ],
+      "title": "Mobile App Design & Development for Wellness Platform",
+      "date": "2024-12-04"
+    },
+    {
+      "id": "clutch-paralect-15",
+      "topic": "Delivery speed",
+      "url": "https://clutch.co/profile/paralect-0#review-15",
+      "rating": 5,
+      "titleI18n": [
+        "AI Business Valuation Service Dev for Business Consulting Co",
+        "AI Business Valuation Service Dev for Business Consulting Co"
+      ],
+      "summary": [
+        "Paralect Inc. successfully delivered the product's MVP, showcasing a broad range of skills. The team provided highly structured project management and maintained good communication with the client through virtual meetings.",
+        "Paralect Inc. successfully delivered the product's MVP, showcasing a broad range of skills. The team provided highly structured project management and maintained good communication with the client through virtual meetings."
+      ],
+      "title": "AI Business Valuation Service Dev for Business Consulting Co",
+      "date": "2024-07-23"
+    },
+    {
+      "id": "clutch-paralect-16",
+      "topic": "Delivery speed",
+      "url": "https://clutch.co/profile/paralect-0#review-16",
+      "rating": 5,
+      "titleI18n": [
+        "Mobile App Dev & CRM Support for Property Rental Marketplace",
+        "Mobile App Dev & CRM Support for Property Rental Marketplace"
+      ],
+      "summary": [
+        "Paralect Inc. successfully delivers their tasks within the given timeframe, much to the client's delight. The team is highly responsive, and internal stakeholders praise the service provider's work ethic and team dynamic.",
+        "Paralect Inc. successfully delivers their tasks within the given timeframe, much to the client's delight. The team is highly responsive, and internal stakeholders praise the service provider's work ethic and team dynamic."
+      ],
+      "title": "Mobile App Dev & CRM Support for Property Rental Marketplace",
+      "date": "2024-03-30"
+    },
+    {
+      "id": "clutch-paralect-17",
+      "topic": "Delivery speed",
+      "url": "https://clutch.co/profile/paralect-0#review-17",
+      "rating": 5,
+      "titleI18n": [
+        "Custom Software Dev for E-Commerce Platform",
+        "Custom Software Dev for E-Commerce Platform"
+      ],
+      "summary": [
+        "Paralect Inc. delivered the project on time, garnering positive feedback and meeting the client's expectations. They communicated frequently and promptly via email and virtual meetings, ensuring an effective workflow. Their understanding of the client's vision and efficient approach were noteworthy.",
+        "Paralect Inc. delivered the project on time, garnering positive feedback and meeting the client's expectations. They communicated frequently and promptly via email and virtual meetings, ensuring an effective workflow. Their understanding of the client's vision and efficient approach were noteworthy."
+      ],
+      "title": "Custom Software Dev for E-Commerce Platform",
+      "date": "2024-01-05"
+    },
+    {
+      "id": "clutch-paralect-18",
+      "topic": "Design",
+      "url": "https://clutch.co/profile/paralect-0#review-18",
+      "rating": 5,
+      "titleI18n": [
+        "Web Development for Financial Services Company",
+        "Web Development for Financial Services Company"
+      ],
+      "summary": [
+        "Paralect Inc. has delivered a functional solution that aligns with the client's needs and requirements. They ensure a smooth workflow through their on-time delivery, clear and open communication, and professionalism. Their great company culture and personable approach are commendable.",
+        "Paralect Inc. has delivered a functional solution that aligns with the client's needs and requirements. They ensure a smooth workflow through their on-time delivery, clear and open communication, and professionalism. Their great company culture and personable approach are commendable."
+      ],
+      "title": "Web Development for Financial Services Company",
+      "date": "2023-08-28"
+    },
+    {
+      "id": "clutch-paralect-19",
+      "topic": "Design",
+      "url": "https://clutch.co/profile/paralect-0#review-19",
+      "rating": 5,
+      "titleI18n": [
+        "Protocol Upgrade & App Updates for Blockchain Company",
+        "Protocol Upgrade & App Updates for Blockchain Company"
+      ],
+      "summary": [
+        "The client is pleased with Paralect Inc.'s services. The team's flexibility has helped them manage the project effectively and deliver upgrades quickly. Their members meet deadlines and deliver reliable services. Overall, the engagement has been highly successful.",
+        "The client is pleased with Paralect Inc.'s services. The team's flexibility has helped them manage the project effectively and deliver upgrades quickly. Their members meet deadlines and deliver reliable services. Overall, the engagement has been highly successful."
+      ],
+      "title": "Protocol Upgrade & App Updates for Blockchain Company",
+      "date": "2023-06-20"
+    },
+    {
+      "id": "clutch-paralect-20",
+      "topic": "Design",
+      "url": "https://clutch.co/profile/paralect-0#review-20",
+      "rating": 5,
+      "titleI18n": [
+        "Web App MVP Development for AI-Based Education Counseling Firm",
+        "Web App MVP Development for AI-Based Education Counseling Firm"
+      ],
+      "summary": [
+        "Paralect Inc. successfully deployed the web app with the expected functionalities. The team was highly responsive and knowledgeable from a workflow standpoint, and internal stakeholders were particularly impressed with the service provider's adaptability and design prowess.",
+        "Paralect Inc. successfully deployed the web app with the expected functionalities. The team was highly responsive and knowledgeable from a workflow standpoint, and internal stakeholders were particularly impressed with the service provider's adaptability and design prowess."
+      ],
+      "title": "Web App MVP Development for AI-Based Education Counseling Firm",
+      "date": "2024-04-08"
+    }
+  ]
+}

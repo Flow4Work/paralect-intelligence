@@ -1,0 +1,89 @@
+{
+  "checkedAt": "2026-12-21T18:40:00+09:00",
+  "source": "https://www.paralect.com/",
+  "sourceRead": "2026-12-21T09:40:00Z",
+  "registeredUsers": 100,
+  "sourceNote": "100+ Products shipped on paralect.com/team; 16+ years building startups",
+  "top": [
+    [
+      "TheraNest",
+      "$1B exit"
+    ],
+    [
+      "Robomongo",
+      "1M+ users"
+    ],
+    [
+      "Clipper",
+      "Clipwing $30K+ MRR"
+    ]
+  ],
+  "issues": [
+    {
+      "id": "offer",
+      "severity": "high",
+      "url": "https://www.paralect.com/",
+      "reproduce": "Open the homepage and compare its first screen with /mvp and /hire",
+      "observed": "The homepage opens with a done-for-you growth marketing offer, while the same domain also sells a $2,900 fixed MVP, developer hiring and AI tools. A visitor arriving from search meets several offers and no single next step.",
+      "impact": "A founder cannot tell in the first screen which job Paralect wants to do for them.",
+      "recommendation": "Lead the homepage with one offer and route the build and hire offers to second-level pages.",
+      "screenshot": null,
+      "title": "Several offers compete on the first screen",
+      "titleKo": "첫 화면에 여러 오퍼가 경쟁",
+      "reproduceKo": "홈페이지 첫 화면을 /mvp, /hire 페이지와 비교",
+      "observedKo": "홈페이지는 성장 마케팅 대행 오퍼로 시작하지만 같은 도메인에서 $2,900 고정가 MVP, 개발자 채용, AI 도구도 판매합니다. 검색으로 들어온 방문자는 여러 오퍼를 만나고 단일 다음 행동을 찾기 어렵습니다.",
+      "impactKo": "창업자가 첫 화면에서 Paralect가 어떤 일을 해주는 곳인지 판단하기 어렵습니다.",
+      "recommendationKo": "홈페이지는 하나의 오퍼로 이끌고 빌드·채용 오퍼는 하위 페이지로 보냅니다."
+    },
+    {
+      "id": "pricing",
+      "severity": "medium",
+      "url": "https://www.paralect.com/",
+      "reproduce": "Read the pricing answer in the homepage FAQ",
+      "observed": "The FAQ says the monthly fee is quoted with the plan and only mentions the media budget as \"a few thousand dollars a month\". Vaneform lists the entry price as a $3,500/mo subscription.",
+      "impact": "Unqualified calls take sales time and buyers cannot compare without a call.",
+      "recommendation": "Publish a starting fee or range so budget fits are filtered before the first call.",
+      "screenshot": null,
+      "title": "Fee is not published",
+      "titleKo": "수수료 미공개",
+      "reproduceKo": "홈페이지 FAQ의 가격 답변 확인",
+      "observedKo": "FAQ는 월 수수료를 플랜과 함께 안내한다고만 하고, 미디어 예산만 \"매달 수천 달러\"라고 밝힙니다. Vaneform은 진입 가격을 월 $3,500 구독으로 표기합니다.",
+      "impactKo": "예산이 맞지 않는 문의가 통화 시간을 쓰게 하고, 구매자는 통화 없이 비교할 수 없습니다.",
+      "recommendationKo": "시작 수수료 또는 범위를 공개해 첫 통화 전에 예산 적합 여부를 거릅니다."
+    },
+    {
+      "id": "searchfit",
+      "severity": "high",
+      "url": "https://vaneform.com/e/paralect-com",
+      "reproduce": "Compare Vaneform keyword samples with the service offer",
+      "observed": "Vaneform keyword samples are t3 code, skills sh, t3code, impeccable and herdr, and December blog posts cover Codex vs Claude Code and Claude Code subagents. Search traffic is largely developer-tool research, not buyers of growth or MVP services.",
+      "impact": "Search visitors may read the post and leave without ever seeing a service page.",
+      "recommendation": "Add a commercial page for each post topic and measure which articles lead to calls.",
+      "screenshot": null,
+      "title": "Search traffic comes from developer-tool queries",
+      "titleKo": "검색 유입이 개발 도구 검색어에서 발생",
+      "reproduceKo": "Vaneform 키워드 샘플과 서비스 오퍼 비교",
+      "observedKo": "Vaneform 키워드 샘플은 t3 code, skills sh, t3code, impeccable, herdr이고 12월 블로그 글은 Codex vs Claude Code, Claude Code subagents를 다룹니다. 검색 유입이 성장·MVP 서비스 구매자가 아닌 개발 도구 리서치에 치우쳐 있습니다.",
+      "impactKo": "검색 방문자가 글만 읽고 서비스 페이지를 보지 않은 채 이탈할 수 있습니다.",
+      "recommendationKo": "각 글 주제별 상업 페이지를 붙이고 어떤 글이 통화로 이어지는지 측정합니다."
+    },
+    {
+      "id": "booking",
+      "severity": "low",
+      "url": "https://cal.com/igor-krasnik/paralect-grow",
+      "reproduce": "Follow the primary call to action",
+      "observed": "Every primary button leads to a personal cal.com booking page. The site collects no email or company detail before the booking and shows no form for visitors who are not ready to book.",
+      "impact": "Interested visitors who do not book leave no way to be followed up.",
+      "recommendation": "Add a two-field form or lead capture beside the booking link.",
+      "screenshot": null,
+      "title": "Booking only, no on-site lead capture",
+      "titleKo": "예약만 가능한 CTA, 사이트 내 리드 수집 없음",
+      "reproduceKo": "주요 버튼 따라가기",
+      "observedKo": "모든 주요 버튼이 개인 cal.com 예약 페이지로 연결됩니다. 사이트는 예약 전 이메일이나 회사 정보를 수집하지 않고, 바로 예약하지 않는 방문자를 위한 폼도 없습니다.",
+      "impactKo": "바로 예약하지 않는 관심 방문자를 후속 연락할 수단이 남지 않습니다.",
+      "recommendationKo": "예약 링크 옆에 두 칸짜리 폼 또는 리드 수집을 둡니다."
+    }
+  ],
+  "reviewCount": 20,
+  "rating": 5
+}

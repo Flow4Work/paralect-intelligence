@@ -1,0 +1,131 @@
+{
+  "collectedAt": "2026-12-21",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/paralect-com",
+  "crosscheck": "https://www.similarweb.com/website/paralect.com/",
+  "kind": "external estimate",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 81271,
+      "mom": -10.94
+    },
+    {
+      "period": "2026-11",
+      "visits": 102603,
+      "mom": 26.24
+    }
+  ],
+  "channels": [
+    [
+      "Search",
+      "검색",
+      51.6
+    ],
+    [
+      "Direct",
+      "직접",
+      27.4
+    ],
+    [
+      "Referrals",
+      "추천",
+      8.7
+    ],
+    [
+      "Social",
+      "소셜",
+      3.9
+    ],
+    [
+      "Display",
+      "디스플레이",
+      2.1
+    ],
+    [
+      "Email",
+      "이메일",
+      2.1
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      1.7
+    ],
+    [
+      "Affiliate",
+      "제휴",
+      1.4
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      1
+    ]
+  ],
+  "countries": [
+    [
+      "United States",
+      "미국",
+      11.5
+    ],
+    [
+      "Poland",
+      "폴란드",
+      6.9
+    ],
+    [
+      "Spain",
+      "스페인",
+      6.5
+    ],
+    [
+      "India",
+      "인도",
+      5.3
+    ],
+    [
+      "Brazil",
+      "브라질",
+      4.5
+    ],
+    [
+      "Others",
+      "기타",
+      65.3
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 78,
+    "pagesPerVisit": 1.91,
+    "bounceRate": 37.63
+  },
+  "funnelSource": "https://join.paralect.com/current-openings/ai-product-maker-vibe-coder",
+  "terms": "https://www.paralect.com/",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/paralect.com/overview/"
+  },
+  "keywordSamples": [
+    [
+      "t3 code",
+      642870
+    ],
+    [
+      "skills sh",
+      39380
+    ],
+    [
+      "t3code",
+      224340
+    ],
+    [
+      "impeccable",
+      195020
+    ],
+    [
+      "herdr",
+      491470
+    ]
+  ]
+}

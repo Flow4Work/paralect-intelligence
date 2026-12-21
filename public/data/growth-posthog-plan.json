@@ -1,0 +1,156 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://www.getaiperks.com/en/jobs/growth-marketing-manager",
+  "identity": "Anonymous distinct_id before signup; identify after verified signup; do not send email, payment data or raw search text. Deduplicate backend events by event_id/payment_id; respect consent and mask session recordings.",
+  "events": [
+    [
+      "landing_view",
+      "First visible landing per session",
+      "client",
+      "locale,device,utm_source,utm_medium,utm_campaign,experiment_variant"
+    ],
+    [
+      "catalogue_view",
+      "Catalogue enters viewport",
+      "client",
+      "session_id,entry_source"
+    ],
+    [
+      "perk_search",
+      "Debounced search submitted",
+      "client",
+      "query_category,result_count; no raw text"
+    ],
+    [
+      "perk_filter_applied",
+      "Filter selection changed",
+      "client",
+      "category,free_only,partner_only,result_count"
+    ],
+    [
+      "perk_view",
+      "Unique detail opened per perk/session",
+      "client",
+      "perk_id,category,eligibility_status,access_type"
+    ],
+    [
+      "signup_started",
+      "Signup dialog opened",
+      "client",
+      "perk_id,method,entry_source"
+    ],
+    [
+      "signup_completed",
+      "Account verified",
+      "server",
+      "user_id,method,perk_id"
+    ],
+    [
+      "trial_offer_viewed",
+      "Trial terms displayed",
+      "client",
+      "plan_id,trial_length,price,currency,renewal_disclosed"
+    ],
+    [
+      "trial_started",
+      "Trial confirmed by billing system",
+      "server",
+      "subscription_id,trial_end_at,plan_id"
+    ],
+    [
+      "unlock_clicked",
+      "Explicit instant charge confirmation accepted",
+      "client",
+      "subscription_id,plan_id,price,currency"
+    ],
+    [
+      "subscription_paid",
+      "Payment confirmed by billing webhook",
+      "server",
+      "subscription_id,payment_id,amount,currency,payment_route"
+    ],
+    [
+      "perk_guide_opened",
+      "Guide accessed",
+      "server",
+      "perk_id,access_type"
+    ],
+    [
+      "claim_intent",
+      "Provider application link selected",
+      "client",
+      "perk_id"
+    ],
+    [
+      "claim_outcome_reported",
+      "Voluntary outcome reported",
+      "server",
+      "perk_id,outcome,verification_type"
+    ],
+    [
+      "subscription_cancelled",
+      "Cancellation confirmed",
+      "server",
+      "subscription_id,cancel_reason_category"
+    ],
+    [
+      "refund_completed",
+      "Refund confirmed",
+      "server",
+      "payment_id,amount,currency"
+    ],
+    [
+      "chargeback_received",
+      "Dispute confirmed",
+      "server",
+      "payment_id,reason_category"
+    ]
+  ],
+  "funnels": [
+    {
+      "name": "Acquisition",
+      "steps": [
+        "landing_view",
+        "catalogue_view",
+        "perk_view",
+        "signup_started",
+        "signup_completed"
+      ],
+      "window": "7 days; unique visitors, cohort by first exposure"
+    },
+    {
+      "name": "Trial activation",
+      "steps": [
+        "signup_completed",
+        "trial_offer_viewed",
+        "trial_started",
+        "perk_guide_opened"
+      ],
+      "window": "Trial-specific window; exclude users not offered a trial"
+    },
+    {
+      "name": "Trial to paid",
+      "steps": [
+        "trial_started",
+        "subscription_paid"
+      ],
+      "window": "Trial end + payment retry window; separate instant Unlock and automatic renewal; mature cohorts only"
+    },
+    {
+      "name": "Direct paid",
+      "steps": [
+        "signup_completed",
+        "subscription_paid"
+      ],
+      "window": "7 days; exclude any trial_started before payment"
+    }
+  ],
+  "guardrails": [
+    "Refunded payers / first-time payers (30d mature cohort)",
+    "Disputed payers / first-time payers",
+    "D30 paid retention / mature first-paid cohort",
+    "Signup errors / signup starts",
+    "CAC = approved channel cost / incremental retained paid subscribers"
+  ],
+  "experiments": "Visitor-level stable assignment, intent-to-treat, segment locale/device/channel; baseline-derived MDE and power, preregister sample/window, check SRM, 95% CI and guardrails. No results before actual data."
+}

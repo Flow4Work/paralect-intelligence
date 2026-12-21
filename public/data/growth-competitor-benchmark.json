@@ -1,0 +1,87 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "Paralect",
+      "domain": "paralect.com",
+      "visits": 102603,
+      "search": 51.6,
+      "direct": 27.4,
+      "source": "https://vaneform.com/e/paralect-com",
+      "period": "2026-11-01",
+      "group": "base"
+    },
+    {
+      "name": "Netguru",
+      "domain": "netguru.com",
+      "visits": 114010,
+      "search": 35.2,
+      "direct": 37.6,
+      "source": "https://vaneform.com/e/netguru-com",
+      "period": "2026-11-01",
+      "group": "access"
+    },
+    {
+      "name": "thoughtbot",
+      "domain": "thoughtbot.com",
+      "visits": 66750,
+      "search": 40,
+      "direct": 40.2,
+      "source": "https://vaneform.com/e/thoughtbot-com",
+      "period": "2026-11-01",
+      "group": "access"
+    },
+    {
+      "name": "Simpalm",
+      "domain": "simpalm.com",
+      "visits": 22860,
+      "search": 31.7,
+      "direct": 40.8,
+      "source": "https://vaneform.com/e/simpalm-com",
+      "period": "2026-11-01",
+      "group": "access"
+    },
+    {
+      "name": "Rootstrap",
+      "domain": "rootstrap.com",
+      "visits": 8210,
+      "search": 26.4,
+      "direct": 33.2,
+      "source": "https://vaneform.com/e/rootstrap-com",
+      "period": "2026-11-01",
+      "group": "access"
+    },
+    {
+      "name": "SpeedMVPs",
+      "domain": "speedmvps.com",
+      "visits": 1190,
+      "search": 35.3,
+      "direct": 39.5,
+      "source": "https://vaneform.com/e/speedmvps-com",
+      "period": "2026-11-01",
+      "group": "access"
+    },
+    {
+      "name": "Toptal",
+      "domain": "toptal.com",
+      "visits": 1760000,
+      "search": 22,
+      "direct": 54.4,
+      "source": "https://vaneform.com/e/toptal-com",
+      "period": "2026-11-01",
+      "group": "access"
+    },
+    {
+      "name": "Upwork",
+      "domain": "upwork.com",
+      "visits": 29920000,
+      "search": 14.6,
+      "direct": 56.3,
+      "source": "https://vaneform.com/e/upwork-com",
+      "period": "2026-11-01",
+      "group": "access"
+    }
+  ]
+}

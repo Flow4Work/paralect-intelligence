@@ -1,0 +1,952 @@
+{
+  "checkedAt": "2026-12-21",
+  "brandLogos": {
+    "getaiperks": "/reviews-assets/logos/paralect.png"
+  },
+  "ratings": [
+    {
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "reviewCount": 20,
+      "url": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "distribution": {
+        "4": 1,
+        "5": 19
+      }
+    }
+  ],
+  "competitorRatings": [],
+  "reviews": [
+    {
+      "id": "clutch-paralect-1",
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "date": "2026-04-20",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Graphic Design for Payment Infrastructure Company",
+      "titleI18n": [
+        "Graphic Design for Payment Infrastructure Company",
+        "Graphic Design for Payment Infrastructure Company"
+      ],
+      "summary": [
+        "Thanks to Paralect Inc.'s work, the client experienced faster sales cycles, increased conversion rates, and stronger message retention from prospects. The team managed the project well, communicating effectively and delivering on time. They understood the needs and translated them well.",
+        "Thanks to Paralect Inc.'s work, the client experienced faster sales cycles, increased conversion rates, and stronger message retention from prospects. The team managed the project well, communicating effectively and delivering on time. They understood the needs and translated them well."
+      ],
+      "text": "Thanks to Paralect Inc.'s work, the client experienced faster sales cycles, increased conversion rates, and stronger message retention from prospects. The team managed the project well, communicating effectively and delivering on time. They understood the needs and translated them well.",
+      "topic": "Design",
+      "reviewer": "Jared King",
+      "reviewerRole": "Co-Founder, Acclaim",
+      "location": "Austin, Texas",
+      "companySize": "1-10 Employees",
+      "projectPeriod": "Jan. - Apr. 2026",
+      "projectCost": "Confidential",
+      "actions": [
+        [
+          "Share the result as a case study",
+          "성과를 사례 연구로 공개하기"
+        ],
+        [
+          "Ask the client for a one-line outcome metric and publish the project page with the number.",
+          "고객에게 한 줄 성과 지표를 요청해 프로젝트 페이지에 숫자와 함께 공개한다."
+        ],
+        [
+          "Qualified call rate from case pages",
+          "사례 페이지에서 발생한 유효 통화 비율"
+        ]
+      ],
+      "url": "https://clutch.co/profile/paralect-0#review-1",
+      "listingUrl": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "clutch-paralect-2",
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "date": "2025-09-05",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Web App Development for Demand Generation Company",
+      "titleI18n": [
+        "Web App Development for Demand Generation Company",
+        "Web App Development for Demand Generation Company"
+      ],
+      "summary": [
+        "Paralect Inc. has delivered a highly polished, easy-to-use web app that has become critical to the client and helped them achieve over 15% year-over-year revenue growth. Their organized and flexible project management stands out, as does their commitment to delivering high-quality products.",
+        "Paralect Inc. has delivered a highly polished, easy-to-use web app that has become critical to the client and helped them achieve over 15% year-over-year revenue growth. Their organized and flexible project management stands out, as does their commitment to delivering high-quality products."
+      ],
+      "text": "Paralect Inc. has delivered a highly polished, easy-to-use web app that has become critical to the client and helped them achieve over 15% year-over-year revenue growth. Their organized and flexible project management stands out, as does their commitment to delivering high-quality products.",
+      "topic": "Outcome",
+      "reviewer": "Tim Ribich",
+      "reviewerRole": "VP, Product, PharosIQ",
+      "location": "Philadelphia, Pennsylvania",
+      "companySize": "501-1,000 Employees",
+      "projectPeriod": "Sep. 2021 - Ongoing",
+      "projectCost": "Confidential",
+      "actions": [
+        [
+          "Share the result as a case study",
+          "성과를 사례 연구로 공개하기"
+        ],
+        [
+          "Ask the client for a one-line outcome metric and publish the project page with the number.",
+          "고객에게 한 줄 성과 지표를 요청해 프로젝트 페이지에 숫자와 함께 공개한다."
+        ],
+        [
+          "Qualified call rate from case pages",
+          "사례 페이지에서 발생한 유효 통화 비율"
+        ]
+      ],
+      "url": "https://clutch.co/profile/paralect-0#review-2",
+      "listingUrl": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "clutch-paralect-3",
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "date": "2025-04-01",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "UX/UI & Graphic Design for Sleep Health Co",
+      "titleI18n": [
+        "UX/UI & Graphic Design for Sleep Health Co",
+        "UX/UI & Graphic Design for Sleep Health Co"
+      ],
+      "summary": [
+        "Paralect Inc. delivered high-quality work within the agreed timeline, meeting the client's expectations. The team communicated frequently via Slack, email, and video calls. Moreover, the team was responsive to feedback and changes. The client was impressed with the team's work quality.",
+        "Paralect Inc. delivered high-quality work within the agreed timeline, meeting the client's expectations. The team communicated frequently via Slack, email, and video calls. Moreover, the team was responsive to feedback and changes. The client was impressed with the team's work quality."
+      ],
+      "text": "Paralect Inc. delivered high-quality work within the agreed timeline, meeting the client's expectations. The team communicated frequently via Slack, email, and video calls. Moreover, the team was responsive to feedback and changes. The client was impressed with the team's work quality.",
+      "topic": "Design",
+      "reviewer": "Shuyu Lin",
+      "reviewerRole": "Founder & CEO, Coco Factory",
+      "location": "United Kingdom",
+      "companySize": "1-10 Employees",
+      "projectPeriod": "Apr. - Nov. 2024",
+      "projectCost": "Confidential",
+      "actions": [
+        [
+          "Share the result as a case study",
+          "성과를 사례 연구로 공개하기"
+        ],
+        [
+          "Ask the client for a one-line outcome metric and publish the project page with the number.",
+          "고객에게 한 줄 성과 지표를 요청해 프로젝트 페이지에 숫자와 함께 공개한다."
+        ],
+        [
+          "Qualified call rate from case pages",
+          "사례 페이지에서 발생한 유효 통화 비율"
+        ]
+      ],
+      "url": "https://clutch.co/profile/paralect-0#review-3",
+      "listingUrl": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "clutch-paralect-4",
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "date": "2023-07-31",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Mobile App Dev for Sports Media Company",
+      "titleI18n": [
+        "Mobile App Dev for Sports Media Company",
+        "Mobile App Dev for Sports Media Company"
+      ],
+      "summary": [
+        "The app that Paralect Inc. has developed has been launched in the App Store and has received positive feedback from users. Paralect Inc. delivers high-quality work in a timely and transparent manner. The team is always ready to communicate ideas via Slack and implement them effectively.",
+        "The app that Paralect Inc. has developed has been launched in the App Store and has received positive feedback from users. Paralect Inc. delivers high-quality work in a timely and transparent manner. The team is always ready to communicate ideas via Slack and implement them effectively."
+      ],
+      "text": "The app that Paralect Inc. has developed has been launched in the App Store and has received positive feedback from users. Paralect Inc. delivers high-quality work in a timely and transparent manner. The team is always ready to communicate ideas via Slack and implement them effectively.",
+      "topic": "Delivery speed",
+      "reviewer": "Patrick Ross",
+      "reviewerRole": "Co-Founder, Spot Technologies Group LTD",
+      "location": "London, England",
+      "companySize": "1-10 Employees",
+      "projectPeriod": "Mar. 2023 - Ongoing",
+      "projectCost": "Confidential",
+      "actions": [
+        [
+          "Share the result as a case study",
+          "성과를 사례 연구로 공개하기"
+        ],
+        [
+          "Ask the client for a one-line outcome metric and publish the project page with the number.",
+          "고객에게 한 줄 성과 지표를 요청해 프로젝트 페이지에 숫자와 함께 공개한다."
+        ],
+        [
+          "Qualified call rate from case pages",
+          "사례 페이지에서 발생한 유효 통화 비율"
+        ]
+      ],
+      "url": "https://clutch.co/profile/paralect-0#review-4",
+      "listingUrl": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "clutch-paralect-5",
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "date": "2023-06-13",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Web Dev for Online Training Platform",
+      "titleI18n": [
+        "Web Dev for Online Training Platform",
+        "Web Dev for Online Training Platform"
+      ],
+      "summary": [
+        "Paralect Inc. effectively established the client's platform, enabling them to launch it for students. The service provider delivered all releases on time and often included additional items. Their expertise, client-oriented attitude, and collaborative and friendly approach were commendable.",
+        "Paralect Inc. effectively established the client's platform, enabling them to launch it for students. The service provider delivered all releases on time and often included additional items. Their expertise, client-oriented attitude, and collaborative and friendly approach were commendable."
+      ],
+      "text": "Paralect Inc. effectively established the client's platform, enabling them to launch it for students. The service provider delivered all releases on time and often included additional items. Their expertise, client-oriented attitude, and collaborative and friendly approach were commendable.",
+      "topic": "Delivery speed",
+      "reviewer": "Daniel Walsh",
+      "reviewerRole": "CEO & Founder, VeroSkills",
+      "location": "Birmingham, Alabama",
+      "companySize": "11-50 Employees",
+      "projectPeriod": "Jan. 2022 - June 2023",
+      "projectCost": "$50,000 to $199,999",
+      "actions": [
+        [
+          "Share the result as a case study",
+          "성과를 사례 연구로 공개하기"
+        ],
+        [
+          "Ask the client for a one-line outcome metric and publish the project page with the number.",
+          "고객에게 한 줄 성과 지표를 요청해 프로젝트 페이지에 숫자와 함께 공개한다."
+        ],
+        [
+          "Qualified call rate from case pages",
+          "사례 페이지에서 발생한 유효 통화 비율"
+        ]
+      ],
+      "url": "https://clutch.co/profile/paralect-0#review-5",
+      "listingUrl": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "clutch-paralect-6",
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "date": "2023-06-08",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Mobile App & Custom Software Dev for Alumni Engagement Co",
+      "titleI18n": [
+        "Mobile App & Custom Software Dev for Alumni Engagement Co",
+        "Mobile App & Custom Software Dev for Alumni Engagement Co"
+      ],
+      "summary": [
+        "Thanks to Paralect Inc., the client has experienced a significant boost in downloads, B2B sales, and engagement levels. The service provider is timely in both delivery and addressing potential issues. Their competencies, trustworthiness, and client-oriented approach are key elements of their work.",
+        "Thanks to Paralect Inc., the client has experienced a significant boost in downloads, B2B sales, and engagement levels. The service provider is timely in both delivery and addressing potential issues. Their competencies, trustworthiness, and client-oriented approach are key elements of their work."
+      ],
+      "text": "Thanks to Paralect Inc., the client has experienced a significant boost in downloads, B2B sales, and engagement levels. The service provider is timely in both delivery and addressing potential issues. Their competencies, trustworthiness, and client-oriented approach are key elements of their work.",
+      "topic": "Delivery speed",
+      "reviewer": "Julie Landeroin",
+      "reviewerRole": "CEO, Nudge",
+      "location": "Paris, France",
+      "companySize": "1-10 Employees",
+      "projectPeriod": "June 2021 - Ongoing",
+      "projectCost": "Confidential",
+      "actions": [
+        [
+          "Share the result as a case study",
+          "성과를 사례 연구로 공개하기"
+        ],
+        [
+          "Ask the client for a one-line outcome metric and publish the project page with the number.",
+          "고객에게 한 줄 성과 지표를 요청해 프로젝트 페이지에 숫자와 함께 공개한다."
+        ],
+        [
+          "Qualified call rate from case pages",
+          "사례 페이지에서 발생한 유효 통화 비율"
+        ]
+      ],
+      "url": "https://clutch.co/profile/paralect-0#review-6",
+      "listingUrl": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "clutch-paralect-7",
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "date": "2023-06-07",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "E-Commerce Dev for Coral Reef Retailer",
+      "titleI18n": [
+        "E-Commerce Dev for Coral Reef Retailer",
+        "E-Commerce Dev for Coral Reef Retailer"
+      ],
+      "summary": [
+        "Paralect Inc. demonstrated excellent capability and willingness to make the client's project successful within a tight deadline. They ensured excellent communication through daily updates and weekly demos. Their collaborative and client-oriented approach was a key element of their work.",
+        "Paralect Inc. demonstrated excellent capability and willingness to make the client's project successful within a tight deadline. They ensured excellent communication through daily updates and weekly demos. Their collaborative and client-oriented approach was a key element of their work."
+      ],
+      "text": "Paralect Inc. demonstrated excellent capability and willingness to make the client's project successful within a tight deadline. They ensured excellent communication through daily updates and weekly demos. Their collaborative and client-oriented approach was a key element of their work.",
+      "topic": "Communication",
+      "reviewer": "Kaiwen Lin",
+      "reviewerRole": "Co-Founder, ReefnBid",
+      "location": "Staten Island, New York",
+      "companySize": "1-10 Employees",
+      "projectPeriod": "Apr. - May 2023",
+      "projectCost": "Confidential",
+      "actions": [
+        [
+          "Share the result as a case study",
+          "성과를 사례 연구로 공개하기"
+        ],
+        [
+          "Ask the client for a one-line outcome metric and publish the project page with the number.",
+          "고객에게 한 줄 성과 지표를 요청해 프로젝트 페이지에 숫자와 함께 공개한다."
+        ],
+        [
+          "Qualified call rate from case pages",
+          "사례 페이지에서 발생한 유효 통화 비율"
+        ]
+      ],
+      "url": "https://clutch.co/profile/paralect-0#review-7",
+      "listingUrl": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "clutch-paralect-8",
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "date": "2023-05-30",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Custom Software Dev for Packaging Solutions Company",
+      "titleI18n": [
+        "Custom Software Dev for Packaging Solutions Company",
+        "Custom Software Dev for Packaging Solutions Company"
+      ],
+      "summary": [
+        "Paralect Inc. successfully delivered the platform according to the planned features and functionalities. Their professionalism, structured approach, and effective communication throughout the project have been commendable. The team has consistently exceeded expectations in all aspects of their work.",
+        "Paralect Inc. successfully delivered the platform according to the planned features and functionalities. Their professionalism, structured approach, and effective communication throughout the project have been commendable. The team has consistently exceeded expectations in all aspects of their work."
+      ],
+      "text": "Paralect Inc. successfully delivered the platform according to the planned features and functionalities. Their professionalism, structured approach, and effective communication throughout the project have been commendable. The team has consistently exceeded expectations in all aspects of their work.",
+      "topic": "Communication",
+      "reviewer": "Daan van Hal",
+      "reviewerRole": "Co-Founder, Pickler",
+      "location": "Amsterdam, Netherlands",
+      "companySize": "1-10 Employees",
+      "projectPeriod": "Oct. 2022 - July 2023",
+      "projectCost": "$50,000 to $199,999",
+      "actions": [
+        [
+          "Share the result as a case study",
+          "성과를 사례 연구로 공개하기"
+        ],
+        [
+          "Ask the client for a one-line outcome metric and publish the project page with the number.",
+          "고객에게 한 줄 성과 지표를 요청해 프로젝트 페이지에 숫자와 함께 공개한다."
+        ],
+        [
+          "Qualified call rate from case pages",
+          "사례 페이지에서 발생한 유효 통화 비율"
+        ]
+      ],
+      "url": "https://clutch.co/profile/paralect-0#review-8",
+      "listingUrl": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "clutch-paralect-9",
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "date": "2023-05-23",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Web Development for SaaS Company",
+      "titleI18n": [
+        "Web Development for SaaS Company",
+        "Web Development for SaaS Company"
+      ],
+      "summary": [
+        "Thanks to Paralect Inc. to's support, the client has acquired paying customers within three weeks of launch and established a health roadmap. The team ensures a smooth workflow by delivering on time, communicating well, providing a clear, strategic perspective, and dealing with issues proactively.",
+        "Thanks to Paralect Inc. to's support, the client has acquired paying customers within three weeks of launch and established a health roadmap. The team ensures a smooth workflow by delivering on time, communicating well, providing a clear, strategic perspective, and dealing with issues proactively."
+      ],
+      "text": "Thanks to Paralect Inc. to's support, the client has acquired paying customers within three weeks of launch and established a health roadmap. The team ensures a smooth workflow by delivering on time, communicating well, providing a clear, strategic perspective, and dealing with issues proactively.",
+      "topic": "Design",
+      "reviewer": "Ethan Summers",
+      "reviewerRole": "CEO, Extelli",
+      "location": "Birmingham, Alabama",
+      "companySize": "1-10 Employees",
+      "projectPeriod": "Aug. 2022 - Ongoing",
+      "projectCost": "Confidential",
+      "actions": [
+        [
+          "Share the result as a case study",
+          "성과를 사례 연구로 공개하기"
+        ],
+        [
+          "Ask the client for a one-line outcome metric and publish the project page with the number.",
+          "고객에게 한 줄 성과 지표를 요청해 프로젝트 페이지에 숫자와 함께 공개한다."
+        ],
+        [
+          "Qualified call rate from case pages",
+          "사례 페이지에서 발생한 유효 통화 비율"
+        ]
+      ],
+      "url": "https://clutch.co/profile/paralect-0#review-9",
+      "listingUrl": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "clutch-paralect-10",
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "date": "2023-05-23",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Mobile App Development for Technology Firm",
+      "titleI18n": [
+        "Mobile App Development for Technology Firm",
+        "Mobile App Development for Technology Firm"
+      ],
+      "summary": [
+        "Paralect Inc. successfully delivered a fully-functional mobile app and elevated the client's landing page and pitch deck, boosting their conversion rates. The team delivered on time and was always available to respond and assist. Their dedication to delivering a top-tier product stood out.",
+        "Paralect Inc. successfully delivered a fully-functional mobile app and elevated the client's landing page and pitch deck, boosting their conversion rates. The team delivered on time and was always available to respond and assist. Their dedication to delivering a top-tier product stood out."
+      ],
+      "text": "Paralect Inc. successfully delivered a fully-functional mobile app and elevated the client's landing page and pitch deck, boosting their conversion rates. The team delivered on time and was always available to respond and assist. Their dedication to delivering a top-tier product stood out.",
+      "topic": "Design",
+      "reviewer": "Mark Brathwaite",
+      "reviewerRole": "Founder, Collab Universe",
+      "location": "Calgary, Alberta",
+      "companySize": "11-50 Employees",
+      "projectPeriod": "Mar. - June 2023",
+      "projectCost": "$50,000 to $199,999",
+      "actions": [
+        [
+          "Share the result as a case study",
+          "성과를 사례 연구로 공개하기"
+        ],
+        [
+          "Ask the client for a one-line outcome metric and publish the project page with the number.",
+          "고객에게 한 줄 성과 지표를 요청해 프로젝트 페이지에 숫자와 함께 공개한다."
+        ],
+        [
+          "Qualified call rate from case pages",
+          "사례 페이지에서 발생한 유효 통화 비율"
+        ]
+      ],
+      "url": "https://clutch.co/profile/paralect-0#review-10",
+      "listingUrl": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "clutch-paralect-11",
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "date": "2022-12-23",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "UI/UX Design & Web Dev for B2B SaaS Company",
+      "titleI18n": [
+        "UI/UX Design & Web Dev for B2B SaaS Company",
+        "UI/UX Design & Web Dev for B2B SaaS Company"
+      ],
+      "summary": [
+        "In four weeks, Paralect Inc. successfully delivered the design and a complete website. The client was impressed with the team’s speed of development and their UI/UX design skills. They also worked well within the budget and timelines; they used Slack, Figma, and Google Docs to manage the project.",
+        "In four weeks, Paralect Inc. successfully delivered the design and a complete website. The client was impressed with the team’s speed of development and their UI/UX design skills. They also worked well within the budget and timelines; they used Slack, Figma, and Google Docs to manage the project."
+      ],
+      "text": "In four weeks, Paralect Inc. successfully delivered the design and a complete website. The client was impressed with the team’s speed of development and their UI/UX design skills. They also worked well within the budget and timelines; they used Slack, Figma, and Google Docs to manage the project.",
+      "topic": "Design",
+      "reviewer": "Arthur B.",
+      "reviewerRole": "CEO & Founder, SaaS Company",
+      "location": "Latvia",
+      "companySize": "11-50 Employees",
+      "projectPeriod": "Nov. - Dec. 2022",
+      "projectCost": "Less than $10,000",
+      "actions": [
+        [
+          "Share the result as a case study",
+          "성과를 사례 연구로 공개하기"
+        ],
+        [
+          "Ask the client for a one-line outcome metric and publish the project page with the number.",
+          "고객에게 한 줄 성과 지표를 요청해 프로젝트 페이지에 숫자와 함께 공개한다."
+        ],
+        [
+          "Qualified call rate from case pages",
+          "사례 페이지에서 발생한 유효 통화 비율"
+        ]
+      ],
+      "url": "https://clutch.co/profile/paralect-0#review-11",
+      "listingUrl": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "clutch-paralect-12",
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "date": "2026-09-04",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Mobile App Prototyping & Dev for Financial Services Co",
+      "titleI18n": [
+        "Mobile App Prototyping & Dev for Financial Services Co",
+        "Mobile App Prototyping & Dev for Financial Services Co"
+      ],
+      "summary": [
+        "Paralect Inc. delivered quality work and met the client's expectations. They communicated effectively via virtual meetings, emails, and messaging apps. The client was impressed with their dedication.",
+        "Paralect Inc. delivered quality work and met the client's expectations. They communicated effectively via virtual meetings, emails, and messaging apps. The client was impressed with their dedication."
+      ],
+      "text": "Paralect Inc. delivered quality work and met the client's expectations. They communicated effectively via virtual meetings, emails, and messaging apps. The client was impressed with their dedication.",
+      "topic": "Communication",
+      "reviewer": "Mark Rudelman",
+      "reviewerRole": "Director, Clink",
+      "location": "United States",
+      "companySize": "1-10 Employees",
+      "projectPeriod": "June 2025 - Aug. 2026",
+      "projectCost": "Confidential",
+      "actions": [
+        [
+          "Share the result as a case study",
+          "성과를 사례 연구로 공개하기"
+        ],
+        [
+          "Ask the client for a one-line outcome metric and publish the project page with the number.",
+          "고객에게 한 줄 성과 지표를 요청해 프로젝트 페이지에 숫자와 함께 공개한다."
+        ],
+        [
+          "Qualified call rate from case pages",
+          "사례 페이지에서 발생한 유효 통화 비율"
+        ]
+      ],
+      "url": "https://clutch.co/profile/paralect-0#review-12",
+      "listingUrl": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "clutch-paralect-13",
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "date": "2025-12-20",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Web & Mobile App Design for Game Show Platform",
+      "titleI18n": [
+        "Web & Mobile App Design for Game Show Platform",
+        "Web & Mobile App Design for Game Show Platform"
+      ],
+      "summary": [
+        "Paralect Inc. has successfully delivered an intuitive, simple, and clean design for the app and website. As a result, the client is pleased with the engagement and has praised the team's project management skills. What stands out about Paralect Inc. is their ability to implement changes with speed.",
+        "Paralect Inc. has successfully delivered an intuitive, simple, and clean design for the app and website. As a result, the client is pleased with the engagement and has praised the team's project management skills. What stands out about Paralect Inc. is their ability to implement changes with speed."
+      ],
+      "text": "Paralect Inc. has successfully delivered an intuitive, simple, and clean design for the app and website. As a result, the client is pleased with the engagement and has praised the team's project management skills. What stands out about Paralect Inc. is their ability to implement changes with speed.",
+      "topic": "Design",
+      "reviewer": "Tom I.",
+      "reviewerRole": "Founder, Majority",
+      "location": "Florida, United States",
+      "companySize": "1-10 Employees",
+      "projectPeriod": "Apr. 2025 - Ongoing",
+      "projectCost": "$10,000 to $49,999",
+      "actions": [
+        [
+          "Share the result as a case study",
+          "성과를 사례 연구로 공개하기"
+        ],
+        [
+          "Ask the client for a one-line outcome metric and publish the project page with the number.",
+          "고객에게 한 줄 성과 지표를 요청해 프로젝트 페이지에 숫자와 함께 공개한다."
+        ],
+        [
+          "Qualified call rate from case pages",
+          "사례 페이지에서 발생한 유효 통화 비율"
+        ]
+      ],
+      "url": "https://clutch.co/profile/paralect-0#review-13",
+      "listingUrl": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "clutch-paralect-14",
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 4.5,
+      "date": "2024-12-04",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Mobile App Design & Development for Wellness Platform",
+      "titleI18n": [
+        "Mobile App Design & Development for Wellness Platform",
+        "Mobile App Design & Development for Wellness Platform"
+      ],
+      "summary": [
+        "Paralect Inc. successfully launched the app with numerous features, meeting the client's expectations. The team was directly aligned with the client's company values. Paralect Inc. understood the problem the client was trying to solve and provided extremely quick responses and excellent support.",
+        "Paralect Inc. successfully launched the app with numerous features, meeting the client's expectations. The team was directly aligned with the client's company values. Paralect Inc. understood the problem the client was trying to solve and provided extremely quick responses and excellent support."
+      ],
+      "text": "Paralect Inc. successfully launched the app with numerous features, meeting the client's expectations. The team was directly aligned with the client's company values. Paralect Inc. understood the problem the client was trying to solve and provided extremely quick responses and excellent support.",
+      "topic": "Design",
+      "reviewer": "Anonymous",
+      "reviewerRole": "Founder, Fitness Platform",
+      "location": "New York City, New York",
+      "companySize": "1-10 Employees",
+      "projectPeriod": "June - Sep. 2024",
+      "projectCost": "Confidential",
+      "actions": [
+        [
+          "Share the result as a case study",
+          "성과를 사례 연구로 공개하기"
+        ],
+        [
+          "Ask the client for a one-line outcome metric and publish the project page with the number.",
+          "고객에게 한 줄 성과 지표를 요청해 프로젝트 페이지에 숫자와 함께 공개한다."
+        ],
+        [
+          "Qualified call rate from case pages",
+          "사례 페이지에서 발생한 유효 통화 비율"
+        ]
+      ],
+      "url": "https://clutch.co/profile/paralect-0#review-14",
+      "listingUrl": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "clutch-paralect-15",
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "date": "2024-07-23",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "AI Business Valuation Service Dev for Business Consulting Co",
+      "titleI18n": [
+        "AI Business Valuation Service Dev for Business Consulting Co",
+        "AI Business Valuation Service Dev for Business Consulting Co"
+      ],
+      "summary": [
+        "Paralect Inc. successfully delivered the product's MVP, showcasing a broad range of skills. The team provided highly structured project management and maintained good communication with the client through virtual meetings.",
+        "Paralect Inc. successfully delivered the product's MVP, showcasing a broad range of skills. The team provided highly structured project management and maintained good communication with the client through virtual meetings."
+      ],
+      "text": "Paralect Inc. successfully delivered the product's MVP, showcasing a broad range of skills. The team provided highly structured project management and maintained good communication with the client through virtual meetings.",
+      "topic": "Delivery speed",
+      "reviewer": "Anonymous",
+      "reviewerRole": "Managing Director, Business Consulting Company",
+      "location": "Munich, Germany",
+      "companySize": "51-200 Employees",
+      "projectPeriod": "Mar. - June 2024",
+      "projectCost": "$10,000 to $49,999",
+      "actions": [
+        [
+          "Share the result as a case study",
+          "성과를 사례 연구로 공개하기"
+        ],
+        [
+          "Ask the client for a one-line outcome metric and publish the project page with the number.",
+          "고객에게 한 줄 성과 지표를 요청해 프로젝트 페이지에 숫자와 함께 공개한다."
+        ],
+        [
+          "Qualified call rate from case pages",
+          "사례 페이지에서 발생한 유효 통화 비율"
+        ]
+      ],
+      "url": "https://clutch.co/profile/paralect-0#review-15",
+      "listingUrl": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "clutch-paralect-16",
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "date": "2024-03-30",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Mobile App Dev & CRM Support for Property Rental Marketplace",
+      "titleI18n": [
+        "Mobile App Dev & CRM Support for Property Rental Marketplace",
+        "Mobile App Dev & CRM Support for Property Rental Marketplace"
+      ],
+      "summary": [
+        "Paralect Inc. successfully delivers their tasks within the given timeframe, much to the client's delight. The team is highly responsive, and internal stakeholders praise the service provider's work ethic and team dynamic.",
+        "Paralect Inc. successfully delivers their tasks within the given timeframe, much to the client's delight. The team is highly responsive, and internal stakeholders praise the service provider's work ethic and team dynamic."
+      ],
+      "text": "Paralect Inc. successfully delivers their tasks within the given timeframe, much to the client's delight. The team is highly responsive, and internal stakeholders praise the service provider's work ethic and team dynamic.",
+      "topic": "Delivery speed",
+      "reviewer": "Anonymous",
+      "reviewerRole": "CEO, Real estate",
+      "location": "San Francisco, California",
+      "companySize": "51-200 Employees",
+      "projectPeriod": "Jan. 2021 - Ongoing",
+      "projectCost": "$1,000,000 to $9,999,999",
+      "actions": [
+        [
+          "Share the result as a case study",
+          "성과를 사례 연구로 공개하기"
+        ],
+        [
+          "Ask the client for a one-line outcome metric and publish the project page with the number.",
+          "고객에게 한 줄 성과 지표를 요청해 프로젝트 페이지에 숫자와 함께 공개한다."
+        ],
+        [
+          "Qualified call rate from case pages",
+          "사례 페이지에서 발생한 유효 통화 비율"
+        ]
+      ],
+      "url": "https://clutch.co/profile/paralect-0#review-16",
+      "listingUrl": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "clutch-paralect-17",
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "date": "2024-01-05",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Custom Software Dev for E-Commerce Platform",
+      "titleI18n": [
+        "Custom Software Dev for E-Commerce Platform",
+        "Custom Software Dev for E-Commerce Platform"
+      ],
+      "summary": [
+        "Paralect Inc. delivered the project on time, garnering positive feedback and meeting the client's expectations. They communicated frequently and promptly via email and virtual meetings, ensuring an effective workflow. Their understanding of the client's vision and efficient approach were noteworthy.",
+        "Paralect Inc. delivered the project on time, garnering positive feedback and meeting the client's expectations. They communicated frequently and promptly via email and virtual meetings, ensuring an effective workflow. Their understanding of the client's vision and efficient approach were noteworthy."
+      ],
+      "text": "Paralect Inc. delivered the project on time, garnering positive feedback and meeting the client's expectations. They communicated frequently and promptly via email and virtual meetings, ensuring an effective workflow. Their understanding of the client's vision and efficient approach were noteworthy.",
+      "topic": "Delivery speed",
+      "reviewer": "Anonymous",
+      "reviewerRole": "CEO & Co-Founder, E-Commerce Platform",
+      "location": "Fort Lauderdale, Florida",
+      "companySize": "1-10 Employees",
+      "projectPeriod": "Nov. - Dec. 2023",
+      "projectCost": "Confidential",
+      "actions": [
+        [
+          "Share the result as a case study",
+          "성과를 사례 연구로 공개하기"
+        ],
+        [
+          "Ask the client for a one-line outcome metric and publish the project page with the number.",
+          "고객에게 한 줄 성과 지표를 요청해 프로젝트 페이지에 숫자와 함께 공개한다."
+        ],
+        [
+          "Qualified call rate from case pages",
+          "사례 페이지에서 발생한 유효 통화 비율"
+        ]
+      ],
+      "url": "https://clutch.co/profile/paralect-0#review-17",
+      "listingUrl": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "clutch-paralect-18",
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "date": "2023-08-28",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Web Development for Financial Services Company",
+      "titleI18n": [
+        "Web Development for Financial Services Company",
+        "Web Development for Financial Services Company"
+      ],
+      "summary": [
+        "Paralect Inc. has delivered a functional solution that aligns with the client's needs and requirements. They ensure a smooth workflow through their on-time delivery, clear and open communication, and professionalism. Their great company culture and personable approach are commendable.",
+        "Paralect Inc. has delivered a functional solution that aligns with the client's needs and requirements. They ensure a smooth workflow through their on-time delivery, clear and open communication, and professionalism. Their great company culture and personable approach are commendable."
+      ],
+      "text": "Paralect Inc. has delivered a functional solution that aligns with the client's needs and requirements. They ensure a smooth workflow through their on-time delivery, clear and open communication, and professionalism. Their great company culture and personable approach are commendable.",
+      "topic": "Design",
+      "reviewer": "Anonymous",
+      "reviewerRole": "Founder, Financial Services Company",
+      "location": "Miami, Florida",
+      "companySize": "1-10 Employees",
+      "projectPeriod": "Jan. 2023 - Ongoing",
+      "projectCost": "$50,000 to $199,999",
+      "actions": [
+        [
+          "Share the result as a case study",
+          "성과를 사례 연구로 공개하기"
+        ],
+        [
+          "Ask the client for a one-line outcome metric and publish the project page with the number.",
+          "고객에게 한 줄 성과 지표를 요청해 프로젝트 페이지에 숫자와 함께 공개한다."
+        ],
+        [
+          "Qualified call rate from case pages",
+          "사례 페이지에서 발생한 유효 통화 비율"
+        ]
+      ],
+      "url": "https://clutch.co/profile/paralect-0#review-18",
+      "listingUrl": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "clutch-paralect-19",
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "date": "2023-06-20",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Protocol Upgrade & App Updates for Blockchain Company",
+      "titleI18n": [
+        "Protocol Upgrade & App Updates for Blockchain Company",
+        "Protocol Upgrade & App Updates for Blockchain Company"
+      ],
+      "summary": [
+        "The client is pleased with Paralect Inc.'s services. The team's flexibility has helped them manage the project effectively and deliver upgrades quickly. Their members meet deadlines and deliver reliable services. Overall, the engagement has been highly successful.",
+        "The client is pleased with Paralect Inc.'s services. The team's flexibility has helped them manage the project effectively and deliver upgrades quickly. Their members meet deadlines and deliver reliable services. Overall, the engagement has been highly successful."
+      ],
+      "text": "The client is pleased with Paralect Inc.'s services. The team's flexibility has helped them manage the project effectively and deliver upgrades quickly. Their members meet deadlines and deliver reliable services. Overall, the engagement has been highly successful.",
+      "topic": "Design",
+      "reviewer": "Anonymous",
+      "reviewerRole": "DAO Coordinator, 0L Network",
+      "location": "Cayman Islands",
+      "companySize": "1-10 Employees",
+      "projectPeriod": "Mar. 2023 - Ongoing",
+      "projectCost": "$10,000 to $49,999",
+      "actions": [
+        [
+          "Share the result as a case study",
+          "성과를 사례 연구로 공개하기"
+        ],
+        [
+          "Ask the client for a one-line outcome metric and publish the project page with the number.",
+          "고객에게 한 줄 성과 지표를 요청해 프로젝트 페이지에 숫자와 함께 공개한다."
+        ],
+        [
+          "Qualified call rate from case pages",
+          "사례 페이지에서 발생한 유효 통화 비율"
+        ]
+      ],
+      "url": "https://clutch.co/profile/paralect-0#review-19",
+      "listingUrl": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    },
+    {
+      "id": "clutch-paralect-20",
+      "companyId": "getaiperks",
+      "company": "Paralect",
+      "platform": "Clutch",
+      "rating": 5,
+      "date": "2024-04-08",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Web App MVP Development for AI-Based Education Counseling Firm",
+      "titleI18n": [
+        "Web App MVP Development for AI-Based Education Counseling Firm",
+        "Web App MVP Development for AI-Based Education Counseling Firm"
+      ],
+      "summary": [
+        "Paralect Inc. successfully deployed the web app with the expected functionalities. The team was highly responsive and knowledgeable from a workflow standpoint, and internal stakeholders were particularly impressed with the service provider's adaptability and design prowess.",
+        "Paralect Inc. successfully deployed the web app with the expected functionalities. The team was highly responsive and knowledgeable from a workflow standpoint, and internal stakeholders were particularly impressed with the service provider's adaptability and design prowess."
+      ],
+      "text": "Paralect Inc. successfully deployed the web app with the expected functionalities. The team was highly responsive and knowledgeable from a workflow standpoint, and internal stakeholders were particularly impressed with the service provider's adaptability and design prowess.",
+      "topic": "Design",
+      "reviewer": "Anonymous",
+      "reviewerRole": "CEO, Xrealone, Inc.",
+      "location": "Saratoga, California",
+      "companySize": "1-10 Employees",
+      "projectPeriod": "Sep. 2023 - Mar. 2024",
+      "projectCost": "$50,000 to $199,999",
+      "actions": [
+        [
+          "Share the result as a case study",
+          "성과를 사례 연구로 공개하기"
+        ],
+        [
+          "Ask the client for a one-line outcome metric and publish the project page with the number.",
+          "고객에게 한 줄 성과 지표를 요청해 프로젝트 페이지에 숫자와 함께 공개한다."
+        ],
+        [
+          "Qualified call rate from case pages",
+          "사례 페이지에서 발생한 유효 통화 비율"
+        ]
+      ],
+      "url": "https://clutch.co/profile/paralect-0#review-20",
+      "listingUrl": "https://clutch.co/profile/paralect-0",
+      "collectedAt": "2026-12-21",
+      "dateBasis": "published"
+    }
+  ],
+  "competitorReviews": [],
+  "competitorCoverage": {
+    "method": "Direct Clutch profile listing, all 20 published reviews. Clutch reports 5.0 overall (Quality 4.9, Schedule 5.0, Cost 4.8, Willing to refer 5.0).",
+    "checkedAt": "2026-12-21",
+    "pages": [
+      {
+        "id": "paralect",
+        "page": 1,
+        "n": 10
+      },
+      {
+        "id": "paralect",
+        "page": 2,
+        "n": 10
+      }
+    ]
+  },
+  "officialSources": [
+    {
+      "url": "https://clutch.co/profile/paralect-0",
+      "type": "Clutch profile"
+    },
+    {
+      "url": "https://www.paralect.com/team",
+      "type": "team page"
+    }
+  ],
+  "feedback": []
+}
