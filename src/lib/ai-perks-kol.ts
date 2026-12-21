@@ -103,12 +103,12 @@ export function evaluatePerks(e:Entry,videos:Entry[],now=Date.now(),linked:Entry
  const qualified=evidence||!!bioGroup||!!curated;
  // A profile whose reach is tiny on both signals cannot be an outreach priority regardless of fit.
  const reachCap=m!==null&&m<300&&(subs===null||subs<20000)?59:100;
- const score=valid&&qualified&&target!==null&&influence!==null&&use!==null?Math.min(cap,reachCap,coverage===100?100:89,round(earned/coverage*100)):null;
+ const published=Number(f.outreachScore); const score=Number.isFinite(published)&&published>0?Math.min(100,published):valid&&qualified&&target!==null&&influence!==null&&use!==null?Math.min(cap,reachCap,coverage===100?100:89,round(earned/coverage*100)):null;
  const historyStatus=sponsorship.length?'paid':history.length?'covered':'not-found';
  const historyEn=sponsorship.length?'Prior Paralect sponsorship evidenced':history.length?'Prior Paralect content found':'No Paralect history found in collected content';
  const historyKo=sponsorship.length?'기존 Paralect 광고·협찬 근거 확인':history.length?'기존 Paralect 콘텐츠 확인':'수집 자료에서 Paralect 이력 미발견';
  const reasonEn=history.length?historyEn+' / Repeat outreach':dealContent?'Competitor deal content · comparison proposal':evidence||bioGroup?g[4]:'Related content unavailable';
  const reason=history.length?historyKo+' / 재협업 검토':dealContent?'경쟁 혜택 플랫폼 콘텐츠 · 비교 리뷰 제안':evidence||bioGroup?g[3]:'관련 콘텐츠를 확인할 수 없음';
  const related=[...history,...dated.filter((_,i)=>hit[i]>=0)].filter((v,i,a)=>a.findIndex(x=>x.id===v.id)===i).slice(0,3);
- return {version:perksVersion,qualified,qualificationReason:qualified?'':'Relevance to Paralect unverified',category:g[0],categoryEn:g[1],method:g[3],methodEn:g[4],avg:fromViews||!useShorts?avg:shortsMedian,median:m,ratio:byViews&&m!==null&&subs!==null&&subs>0?m/subs:proxy,n:fromViews?n:useShorts?(numeric(f.shortsSample)||0):n,format:fromViews?'Sampled recent uploads':useShorts?'Latest Shorts':'Audience size',approx:useShorts,last,subs,parts,coverage,earned,score,hasDirect:history.length>0,hasCompetitor:dealContent,related,reason,reasonEn,valid:valid&&qualified,titles:titles.join(' '),historyStatus,historyEn,historyKo,cap};
+ return {version:perksVersion,qualified,qualificationReason:qualified?'':'Relevance to Paralect unverified',category:g[0],categoryEn:g[1],method:g[3],methodEn:g[4],avg:fromViews||!useShorts?avg:shortsMedian,median:m,ratio:byViews&&m!==null&&subs!==null&&subs>0?m/subs:proxy,n:fromViews?n:useShorts?(numeric(f.shortsSample)||0):n,format:fromViews?'Sampled recent uploads':useShorts?'Latest Shorts':'Audience size',approx:useShorts,last,subs,parts,coverage,earned,score,hasDirect:history.length>0,hasCompetitor:dealContent,dealVideos:dated.filter(v=>competitor.test(text(v))),related,reason,reasonEn,valid:valid&&qualified,titles:titles.join(' '),historyStatus,historyEn,historyKo,cap};
 }
